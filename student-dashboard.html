@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Clear Pass Kenya</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-check-double"></i>
+                <span>Clear<span class="highlight">Pass</span></span>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="active"><a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <div class="welcome-section" id="welcomeSection">
+                <h1>Loading...</h1>
+            </div>
+
+            <!-- Progress Card -->
+            <div class="progress-card">
+                <h3>Clearance Progress</h3>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar" style="width: 0%"></div>
+                </div>
+                <p id="progressText">0/4 Departments Cleared</p>
+            </div>
+
+            <!-- Department Cards -->
+            <h2>Department Status</h2>
+            <div class="department-grid" id="departmentGrid">
+                <!-- Will be filled by JavaScript -->
+            </div>
+
+            <!-- Request Button -->
+            <button class="btn btn-primary btn-large" id="requestBtn" onclick="requestClearance()" disabled>
+                Request Final Clearance
+            </button>
+        </main>
+    </div>
+
+    <script src="js/student.js"></script>
+</body>
+</html>
